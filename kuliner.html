@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nama Usaha — Tagline Singkat</title>
+  <meta name="description" content="Deskripsi singkat usaha Anda untuk hasil pencarian Google (maks. 155 karakter).">
+  <meta property="og:title" content="Nama Usaha">
+  <meta property="og:description" content="Deskripsi singkat usaha Anda.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="kuliner.css">
+
+<style>
+.demo-banner{background:#fff7e0;color:#6b4e00;text-align:center;font:600 13px/1.4 system-ui,sans-serif;padding:7px 10px;border-bottom:1px solid #f0dca0}
+.demo-banner a{color:inherit}
+</style>
+</head>
+<body>
+<div class="demo-banner">Contoh desain &mdash; data fiktif. <a href="./">Lihat contoh lainnya</a></div>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" data-bind="name">Nama Usaha</a>
+    <button class="burger" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="menu" id="menu">
+      <a href="#layanan">Layanan</a>
+      <a href="#keunggulan">Keunggulan</a>
+      <a href="#testimoni">Testimoni</a>
+      <a href="#lokasi">Lokasi</a>
+      <a href="#" class="btn btn-small" data-wa>Pesan</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow" data-bind="eyebrow">Usaha Lokal Terpercaya</p>
+        <h1 data-bind="headline">Judul utama yang menjelaskan manfaat untuk pelanggan</h1>
+        <p class="lead" data-bind="subheadline">Satu atau dua kalimat yang menjelaskan apa yang Anda jual dan kenapa pelanggan harus memilih Anda.</p>
+        <div class="cta-row">
+          <a href="#" class="btn" data-wa>Pesan via WhatsApp</a>
+          <a href="#layanan" class="btn btn-ghost">Lihat Layanan</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><span>Foto / Logo<br>Usaha</span></div>
+    </div>
+  </section>
+
+  <section id="keunggulan" class="section alt">
+    <div class="container">
+      <h2>Kenapa Memilih Kami</h2>
+      <div class="grid grid-3" id="features"></div>
+    </div>
+  </section>
+
+  <section id="layanan" class="section">
+    <div class="container">
+      <h2>Layanan &amp; Harga</h2>
+      <p class="sub">Pilih yang sesuai kebutuhan Anda.</p>
+      <div class="grid grid-3" id="services"></div>
+    </div>
+  </section>
+
+  <section id="testimoni" class="section alt">
+    <div class="container">
+      <h2>Kata Pelanggan</h2>
+      <div class="grid grid-3" id="testimonials"></div>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="container center">
+      <h2>Siap memesan?</h2>
+      <p>Chat kami sekarang, respons cepat di jam operasional.</p>
+      <a href="#" class="btn btn-light" data-wa>Chat WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="lokasi" class="section">
+    <div class="container grid grid-2">
+      <div>
+        <h2>Lokasi &amp; Jam Buka</h2>
+        <p data-bind="address">Alamat lengkap usaha Anda</p>
+        <p><strong>Jam buka:</strong> <span data-bind="hours">Setiap hari, 08.00–20.00</span></p>
+        <p><strong>WhatsApp:</strong> <a href="#" data-wa data-bind="phoneDisplay">0812-3456-7890</a></p>
+        <p><strong>Instagram:</strong> <a href="#" data-ig data-bind="instagram">@namausaha</a></p>
+      </div>
+      <div class="map">
+        <iframe id="map" title="Peta lokasi" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">© <span id="year"></span> <span data-bind="name">Nama Usaha</span>. Semua hak dilindungi.</div>
+</footer>
+
+<a href="#" class="wa-float" data-wa aria-label="Chat WhatsApp">WA</a>
+
+<script src="kuliner.js"></script>
+</body>
+</html>
